@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menù - IK'S Burger</title>
+    <link rel="stylesheet" href="stile.css">
+    <link rel="icon" href="IMG_NEW/Altro/favicon-tiffany.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<!-- INTRODUZIONE -->
+<section class="menu-intro">
+    <div class="menu-overlay"></div>
+    <div class="intro-container">
+        <!-- <p class="menu-eyebrow">La Nostra Selezione</p>
+        <h1>Un menù pensato per <span>distinguersi</span></h1>
+        <p class="menu-description">
+            Burger gourmet, wrap e specialità preparate al momento
+            con ingredienti selezionati e qualità garantita.
+        </p> -->
+    </div>
+</section>
+
+<!-- CAROUSEL STICKY SEZIONI -->
+<section class="menu-carousel">
+    <div class="menu-carousel-track">
+        <button class="menu-btn" data-target="manzo">Manzo</button>
+        <button class="menu-btn" data-target="pollo">Pollo</button>
+        <button class="menu-btn" data-target="salva-euro">Salva Euro</button>
+        <button class="menu-btn" data-target="wraps">Wraps</button>
+        <button class="menu-btn" data-target="box">Box</button>
+        <button class="menu-btn" data-target="snacks">Snacks</button>
+        <button class="menu-btn" data-target="salse">Salse</button>
+        <button class="menu-btn" data-target="aggiunti">Aggiunti</button>
+        <button class="menu-btn" data-target="shakes">Shakes</button>
+        <button class="menu-btn" data-target="pizze">Pizze</button>
+        <button class="menu-btn" data-target="dessert">Dessert</button>
+        <button class="menu-btn" data-target="bibite">Bibite</button>
+    </div>
+</section>
+
+<!-- SEZIONI MENÙ -->
+<section id="manzo" class="menu-section">
+    <h2>MENU MANZO SMASH</h2>
+    <p class="section-subtitle">PANINO - PATATINE - BIBITA</p>
+    <div class="menu-items"></div>
+</section>
+
+<section id="pollo" class="menu-section">
+    <h2>MENU POLLO</h2>
+    <p class="section-subtitle">PANINO - PATATINE - BIBITA</p>
+    <div class="menu-items"></div>
+</section>
+
+<section id="salva-euro" class="menu-section">
+    <h2>SALVA EURO</h2>
+    <p class="section-subtitle">I NOSTRI BURGER CONVENIENTI</p>
+    <div class="menu-items"></div>
+</section>
+
+<section id="wraps" class="menu-section">
+    <h2>WRAPS</h2>
+    <p class="section-subtitle">PANINO - PATATINE - BIBITA</p>
+    <div class="menu-items"></div>
+</section>
+
+<section id="box" class="menu-section">
+    <h2>BOX</h2>
+    <div class="menu-items"></div>
+</section>
+
+<section id="snacks" class="menu-section">
+    <h2>SNACKS</h2>
+    <div class="menu-items"></div>
+</section>
+
+<section id="salse" class="menu-section">
+    <h2>SALSE</h2>
+    <p class="section-subtitle">0,40€ CAD. (CHEDDAR 1,00€)</p>
+    <div class="menu-items"></div>
+</section>
+
+<section id="aggiunti" class="menu-section">
+    <h2>AGGIUNTI / EXTRA</h2>
+    <p class="section-subtitle">PERSONALIZZA IL TUO PANINO</p>
+    <div class="aggiunti-grid" id="aggiunti-container"></div>
+</section>
+
+<section id="shakes" class="menu-section">
+    <h2>MILKSHAKES</h2>
+    <div class="menu-items"></div>
+</section>
+
+<section id="pizze" class="menu-section">
+    <h2>PIZZE</h2>
+    <h5>(solo a Bologna Alessandrini e Carpi)</h5>
+    <div class="menu-items"></div>
+</section>
+
+<section id="dessert" class="menu-section">
+    <h2>DESSERTS</h2>
+    <div class="menu-items"></div>
+</section>
+
+<section id="bibite" class="menu-section">
+    <h2>DRINKS</h2>
+    <div class="menu-items"></div>
+</section>
+
+<!-- MODAL POP-UP -->
+<div id="menu-modal" class="menu-modal">
+    <div class="menu-modal-content">
+        <span class="menu-modal-close">&times;</span>
+        <img id="modal-img" src="" alt="">
+        <h3 id="modal-title"></h3>
+        <div id="modal-price" class="modal-price"></div>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<script src="menu-script.js"></script>
+
+</body>
+</html>

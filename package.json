@@ -1,0 +1,10 @@
+{
+  "name": "iksburger-copy",
+  "version": "1.0.0",
+  "description": "Copy of iksburger.com website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve ."
+  },
+  "dependencies": {}
+}

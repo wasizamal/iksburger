@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpi - IK'S Burger</title>
+    <link rel="stylesheet" href="stile.css">
+    <link rel="icon" href="IMG_NEW/Altro/favicon-tiffany.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<!-- HERO -->
+<section class="hero-slider" style="height:60vh;">
+    <div class="hero-slide active" style="background-image:url('IMG_NEW/Altro/localeCarpi.jpg');">
+        <div class="hero-content">
+            <h1><span>Carpi</span></h1>
+            <p>Visita la nostra location in Via Don D. Albertario🍔</p>
+        </div>
+    </div>
+</section>
+
+<!-- INFORMAZIONI LOCATION -->
+<section class="location-section">
+    <h2>Informazioni</h2>
+    <div class="location-container">
+
+        <!-- Indirizzo -->
+        <div class="location-card">
+            <div class="location-icon">📍</div>
+            <div class="location-details">
+                <h3>Indirizzo</h3>
+                <p>Via Don D. Albertario 43 Carpi</p>
+            </div>
+        </div>
+
+        <!-- Telefono -->
+        <div class="location-card">
+            <div class="location-icon">📞</div>
+            <div class="location-details">
+                <h3>Telefono</h3>
+                <p><a href="tel:0599614891">059-9614891</a></p>
+            </div>
+        </div>
+
+        <!-- Email -->
+        <div class="location-card">
+            <div class="location-icon">✉️</div>
+            <div class="location-details">
+                <h3>Email</h3>
+                <p><a href="mailto:ikscarpi@gmail.com">ikscarpi@gmail.com</a></p>
+            </div>
+        </div>
+
+        <!-- Orari -->
+        <div class="location-card">
+            <div class="location-icon">🕐</div>
+            <div class="location-details">
+                <h3>Orari</h3>
+                <div class="location-social">
+                    <p>Lun-Dom: 12:00 - 23:30</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MAPPA -->
+<section class="news-section">
+    <div class="news-container">
+        <div class="news-text">
+            <h2>Dove Trovarci</h2>
+            <p>La nostra location è in una zona ben collegata e facilmente raggiungibile in auto e con i mezzi pubblici</p>
+            <a href="https://maps.app.goo.gl/HCud1DqgwUmcMGodA" target="_blank" class="btn-primary">Apri su Google Maps</a>
+        </div>
+        <div class="news-image">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3358.4724968516753!2d10.879931776578246!3d44.795240477823036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477f8dbb215ac94b%3A0x2d46f5227488364b!2sIK%E2%80%99s%20Burger%20Carpi!5e1!3m2!1sit!2sit!4v1776375142153!5m2!1sit!2sit"
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa Carpi">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<script src="location-script.js"></script>
+<script>
+    Promise.all([
+    fetch("navbar.html").then(r=>r.text()).then(d => document.getElementById("navbar").innerHTML = d),
+    fetch("footer.html").then(r=>r.text()).then(d => document.getElementById("footer").innerHTML = d)
+]).then(() => {
+    initNavbar();
+    generateMenu();
+    initMenuCarousel();
+});
+</script>
+</body>
+</html>
